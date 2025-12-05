@@ -1,12 +1,14 @@
 {
-  "name": "demo-mercadopago-mcp-server",
+  "name": "@iflow-mcp/demo-mercadopago-mcp-server",
   "version": "0.1.0",
   "description": "A demo Model Context Protocol server for Mercado Pago",
-  "private": true,
   "type": "module",
   "files": [
     "build"
   ],
+  "bin": {
+    "demo-mercadopago-mcp-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
